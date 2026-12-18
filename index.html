@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>富山・氷見 海鮮とスノボの旅｜旅のしおり</title>
+<style>
+:root{--ink:#182632;--muted:#61717d;--line:#dce5e9;--blue:#176b87;--ice:#eaf4f7;--sand:#f7f3eb;--white:#fff;--green:#32745a}
+*{box-sizing:border-box}body{margin:0;background:#f3f6f7;color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif;line-height:1.7}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:920px;margin:auto;padding:24px 18px 64px}
+.hero{background:linear-gradient(135deg,#123c53,#237d98);color:#fff;border-radius:22px;padding:30px 28px;margin-bottom:20px}.eyebrow{font-size:12px;letter-spacing:.14em;opacity:.8}.hero h1{font-size:clamp(25px,5vw,38px);line-height:1.3;margin:8px 0}.hero p{margin:8px 0 0;color:#e5f2f5}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.chip{background:#ffffff20;border:1px solid #ffffff45;border-radius:99px;padding:4px 11px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0 22px}.stat{background:white;border:1px solid var(--line);border-radius:14px;padding:13px}.stat b{display:block;font-size:19px}.stat small{color:var(--muted)}
+.section{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;margin:16px 0}.section h2{margin:0 0 14px;font-size:21px}.dayhead{display:flex;align-items:center;gap:10px;margin-bottom:14px}.date{background:var(--ice);color:var(--blue);font-weight:700;border-radius:10px;padding:7px 10px;white-space:nowrap}.timeline{border-left:2px solid #d8e8ed;margin-left:9px;padding-left:18px}.event{position:relative;padding:0 0 17px}.event:before{content:"";position:absolute;left:-25px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--blue);border:2px solid white;box-shadow:0 0 0 1px var(--blue)}.time{font-weight:750;color:var(--blue);font-variant-numeric:tabular-nums}.event p{margin:2px 0 0}.note{background:var(--sand);border-left:4px solid #c69c55;padding:12px 14px;border-radius:8px;margin:12px 0;font-size:14px}.good{background:#edf6f1;border-left-color:var(--green)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}.mini{background:#f8fafb;border:1px solid var(--line);border-radius:12px;padding:14px}.mini h3{font-size:16px;margin:0 0 6px}.muted{color:var(--muted);font-size:14px}.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.links a{display:inline-block;border:1px solid var(--line);border-radius:9px;padding:6px 10px;font-size:13px;background:white}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:9px 7px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--muted);font-weight:600}.right{text-align:right}.checklist label{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid #edf0f1}.checklist input{width:18px;height:18px;margin-top:4px;accent-color:var(--blue)}.footer{text-align:center;color:var(--muted);font-size:12px;padding:16px}
+@media(max-width:650px){.wrap{padding:14px 12px 40px}.hero{padding:23px 19px}.grid{grid-template-columns:1fr}.cols{grid-template-columns:1fr}.section{padding:17px}.hide-mobile{display:none}}
+@media print{body{background:#fff}.wrap{max-width:none;padding:0}.hero,.section,.stat{break-inside:avoid;box-shadow:none}.links a{color:#111}}
+
+/* Photo gallery and interactive tabs */
+.tabs{display:flex;gap:8px;margin:18px 0 16px;position:sticky;top:0;z-index:5;background:#f3f6f7;padding:8px 0}
+.tabbtn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:10px 18px;font-weight:750;cursor:pointer}
+.tabbtn.active{background:var(--blue);border-color:var(--blue);color:#fff}
+.photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 22px}
+.photo{margin:0;background:#fff;border:1px solid var(--line);border-radius:15px;overflow:hidden;box-shadow:0 3px 14px #1826320c}
+.photo img{width:100%;height:210px;object-fit:cover;display:block;background:#eaf0f2}
+.photo figcaption{padding:10px 12px;font-size:13px}.photo figcaption b{display:block;font-size:15px;margin-bottom:2px}.photo small{color:var(--muted)}
+.expense-intro{background:var(--ice);padding:13px 15px;border-radius:12px;font-size:14px;margin-bottom:16px}
+.expense-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.field{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:650}.field input,.field select{width:100%;border:1px solid #cbd7dc;border-radius:9px;padding:10px;font:inherit;font-weight:400;background:#fff;color:var(--ink)}
+.field.full{grid-column:1/-1}.actionrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.action{border:0;border-radius:9px;background:var(--blue);color:white;padding:10px 15px;font-weight:700;cursor:pointer}.action.secondary{background:#eaf0f2;color:var(--ink);border:1px solid var(--line)}.action.danger{background:#fff;color:#a33;border:1px solid #e7caca}
+.summary-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}.summary-card{border:1px solid var(--line);border-radius:12px;padding:12px;background:#f8fafb}.summary-card small{display:block;color:var(--muted)}.summary-card strong{font-size:19px;display:block;font-variant-numeric:tabular-nums}
+.table-wrap{overflow-x:auto}.expense-table{min-width:650px}.expense-table td,.expense-table th{white-space:nowrap}.delete-btn{border:1px solid #e7caca;color:#a33;background:white;border-radius:7px;padding:4px 8px;cursor:pointer}
+.settlement{background:#edf6f1;border-left:4px solid var(--green);border-radius:9px;padding:14px;margin-top:14px}.empty{color:var(--muted);padding:18px;text-align:center;border:1px dashed var(--line);border-radius:10px}
+@media(max-width:650px){.photo-grid{grid-template-columns:1fr}.photo img{height:190px}.expense-form{grid-template-columns:1fr}.field.full{grid-column:auto}.summary-grid{grid-template-columns:1fr}}
+@media print{.tabs,.expense-form,.actionrow{display:none!important}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="hero"><div class="eyebrow">TRAVEL BOOKLET / TOYAMA & HIMI</div><h1>富山・氷見<br>海鮮とスノーボードの旅</h1><p>海の幸、温泉、雪山を楽しむ2泊3日。</p><div class="chips"><span class="chip">2027年2月20日(土)〜22日(月)</span><span class="chip">2名旅行</span><span class="chip">東京発着</span></div></header>
+<nav class="tabs" aria-label="しおりのタブ">
+<button class="tabbtn active" id="showItinerary" type="button" aria-selected="true">旅程・観光</button>
+<button class="tabbtn" id="showExpenses" type="button" aria-selected="false">費用入力・精算</button>
+</nav>
+<div id="itineraryTab">
+<section class="section"><h2>旅先の景色を先取り</h2><p class="muted">富山・氷見で楽しみたい景色のイメージ。以下は旅の雰囲気を伝えるためのイメージ画像（AI生成）で、実際の施設・風景写真ではありません。</p>
+<div class="photo-grid">
+<figure class="photo"><img loading="lazy" src="assets/amaharashi.jpg" alt="雪の立山連峰と雨晴海岸"><figcaption><b>雨晴海岸｜海越しの立山連峰</b><small>晴れた日に出会いたい、富山を代表する絶景。イメージ画像</small></figcaption></figure>
+<figure class="photo"><img loading="lazy" src="assets/himi_banya.jpg" alt="ひみ番屋街の木造の入口"><figcaption><b>ひみ番屋街｜氷見の海の幸</b><small>海鮮ランチとお土産探し。イメージ画像</small></figcaption></figure>
+<figure class="photo"><img loading="lazy" src="assets/umiakari_onsen.jpg" alt="富山湾を望むうみあかりの露天風呂"><figcaption><b>うみあかり｜海を望む露天風呂</b><small>2日目の夜は温泉でゆっくり。イメージ画像</small></figcaption></figure>
+<figure class="photo"><img loading="lazy" src="assets/tateyama_snowboard.jpg" alt="立山山麓スキー場でジャンプするスノーボーダー"><figcaption><b>立山山麓｜旅の締めはスノーボード</b><small>最終日は雪山で半日滑走。イメージ画像</small></figcaption></figure>
+</div></section>
+<div class="grid"><div class="stat"><small>旅行日数</small><b>2泊3日</b></div><div class="stat"><small>宿泊</small><b>富山市内1泊＋氷見1泊</b></div><div class="stat"><small>移動</small><b>新幹線＋鉄道＋レンタカー</b></div></div>
+<section class="section"><h2>旅程の全体像</h2><div class="cols"><div class="mini"><h3>2/20（土）富山市内</h3><p>東京から富山へ。市内を軽く散策して、海鮮・寿司の夕食。</p></div><div class="mini"><h3>2/21（日）雨晴・氷見温泉</h3><p>電車で雨晴海岸へ。氷見番屋街で昼食後、うみあかりに宿泊。</p></div><div class="mini"><h3>2/22（月）スノーボード</h3><p>氷見から富山駅へ戻り、駅前でレンタカー。立山山麓で半日滑走。</p></div><div class="mini"><h3>旅の予算目安</h3><p><b>1人 約8.5万〜10.5万円</b><br><span class="muted">2名合計 約17万〜21万円。予約時の料金で変動。</span></p></div></div></section>
+<section class="section"><div class="dayhead"><span class="date">DAY 1</span><h2>2月20日（土）東京 → 富山</h2></div><div class="timeline">
+<div class="event"><div class="time">昼過ぎ</div><p><b>東京駅から北陸新幹線で富山へ</b><br>所要約2時間10分。列車は予約開始後に確定。</p></div>
+<div class="event"><div class="time">15:30〜16:30頃</div><p><b>富山駅到着・ホテルにチェックイン</b><br>候補：<a href="https://www.h-jalcity.com/toyama/" target="_blank" rel="noopener">ホテルJALシティ富山</a> または <a href="https://www.daiwaroynet.jp/toyama-ekimae/" target="_blank" rel="noopener">ダイワロイネットホテル富山駅前</a>。</p></div>
+<div class="event"><div class="time">夕方</div><p><b>富山城址公園を散策</b><br>ホテルから徒歩圏。天候が悪ければ駅周辺でカフェ・買い物に変更。</p></div>
+<div class="event"><div class="time">夜</div><p><b>富山駅周辺で海鮮・寿司ディナー</b><br>白えび、ホタルイカ、寒ブリなど季節の魚介を楽しむ。</p></div></div>
+<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=ホテルJALシティ富山" target="_blank" rel="noopener">ホテル地図</a><a href="https://www.google.com/maps/search/?api=1&query=富山城址公園" target="_blank" rel="noopener">富山城址公園</a><a href="https://www.eki-net.com/" target="_blank" rel="noopener">えきねっと</a></div></section>
+<section class="section"><div class="dayhead"><span class="date">DAY 2</span><h2>2月21日（日）雨晴海岸 → 氷見 → うみあかり</h2></div><div class="timeline">
+<div class="event"><div class="time">朝</div><p><b>富山駅から高岡経由で雨晴駅へ</b><br>あいの風とやま鉄道＋JR氷見線を利用。レンタカーは使わない日。</p></div>
+<div class="event"><div class="time">10:00〜11:30頃（目安）</div><p><b><a href="https://www.google.com/maps/search/?api=1&query=雨晴海岸" target="_blank" rel="noopener">雨晴海岸</a>を散策</b><br>海越しの立山連峰を望む景勝地。天候・雲量によって眺望は変わる。</p></div>
+<div class="event"><div class="time">昼前〜昼</div><p><b>JR氷見線で氷見駅へ</b><br>氷見駅から市街地周遊バスまたはタクシーで番屋街へ。</p></div>
+<div class="event"><div class="time">12:00〜13:30頃</div><p><b><a href="https://www.google.com/maps/search/?api=1&query=ひみ番屋街" target="_blank" rel="noopener">ひみ番屋街</a>で海鮮ランチ</b><br>氷見の魚、寿司、海鮮丼など。食後はお土産・軽い散策。</p></div>
+<div class="event"><div class="time">14:30〜15:00頃</div><p><b>タクシー等でうみあかりへ</b><br>15:00チェックイン。夕食・温泉でゆっくり過ごす。</p></div>
+<div class="event"><div class="time">夜</div><p><b><a href="https://www.umiakari.jp/" target="_blank" rel="noopener">氷見温泉郷 くつろぎの宿 うみあかり</a>に宿泊</b><br>【予約済】スタンダード・ひみ基本会席（メイン：氷見牛すき焼き鍋）。禁煙・華の棟／海側・特別和洋室。朝夕食付き。</p></div></div><div class="note good"><b>宿泊予約確定：</b>2027年2月21日（日）から1泊、2名1室。チェックイン予定15:00／チェックアウト10:00。宿泊料金は2名合計57,200円（会員割引適用後）。入湯税は別途、現地払い。</div>
+<div class="note"><b>交通のポイント：</b>2/21は公共交通＋必要に応じてタクシーで移動する想定です。氷見線・市街地周遊バスの時刻は旅行日が近づいたら再確認。うみあかりの駅送迎はJR氷見駅到着時刻を事前連絡して利用可（送迎可能時間は14〜18時）。番屋街から宿へ直接向かう場合はタクシーが確実です。</div>
+<div class="links"><a href="https://www.kitokitohimi.com/site/stay/454.html" target="_blank" rel="noopener">氷見市街地周遊バス</a><a href="https://timetable.jr-odekake.net/line-timetable/2837" target="_blank" rel="noopener">JR氷見線（高岡→氷見）</a><a href="https://timetable.jr-odekake.net/line-timetable/2838" target="_blank" rel="noopener">JR氷見線（氷見→高岡）</a><a href="https://www.umiakari.jp/" target="_blank" rel="noopener">うみあかり公式</a></div></section>
+<section class="section"><div class="dayhead"><span class="date">DAY 3</span><h2>2月22日（月）立山山麓でスノーボード → 東京</h2></div><div class="timeline">
+<div class="event"><div class="time">朝</div><p><b>うみあかりで朝食・チェックアウト</b><br>チェックアウト10:00。宿の送迎バスで氷見駅へ向かい、氷見線・あいの風とやま鉄道で富山駅へ戻る想定。</p></div>
+<div class="event"><div class="time">10:00〜10:30頃</div><p><b>富山駅前でレンタカーを借りる</b><br><a href="https://rent.toyota.co.jp/" target="_blank" rel="noopener">トヨタレンタカー富山駅前店</a>など。スタッドレスタイヤ装着を予約時に確認。</p></div>
+<div class="event"><div class="time">11:00頃</div><p><b><a href="https://www.tateyama36.co.jp/" target="_blank" rel="noopener">立山山麓スキー場</a>到着</b><br>富山駅から車で約40〜50分が目安。レンタル手続き・着替え。</p></div>
+<div class="event"><div class="time">11:30〜15:30頃</div><p><b>スノーボード（4時間程度）</b><br>4時間券を想定。レンタルは板・ブーツ・ウェアの在庫と受付方法を事前確認。</p></div>
+<div class="event"><div class="time">16:00〜17:00頃</div><p><b>富山駅へ戻り、レンタカー返却</b><br>返却後、駅で夕食・お土産購入。</p></div>
+<div class="event"><div class="time">19:00以降</div><p><b>北陸新幹線で東京へ</b><br>帰りの列車はレンタカー返却時間と余裕を持たせて予約。</p></div></div>
+<div class="note"><b>冬道の注意：</b>積雪・凍結・視界不良で所要時間が延びる可能性があります。滑走時間を短縮しても、帰りの新幹線に余裕を持たせる計画に。スキー場の営業・積雪状況は直前に公式サイトで確認。</div>
+<div class="links"><a href="https://www.tateyama36.co.jp/" target="_blank" rel="noopener">スキー場公式・営業状況</a><a href="https://tateyama36.co.jp/price/" target="_blank" rel="noopener">リフト券・レンタル料金</a><a href="https://www.google.com/maps/dir/?api=1&origin=富山駅&destination=立山山麓スキー場&travelmode=driving" target="_blank" rel="noopener">富山駅〜スキー場のルート</a></div></section>
+<section class="section"><h2>費用の目安（1人あたり）</h2><table><tr><th>項目</th><th class="right">目安</th></tr><tr><td>北陸新幹線 往復</td><td class="right">26,000〜30,000円</td></tr><tr><td>2/20 富山市内ホテル</td><td class="right">7,000〜10,000円</td></tr><tr><td>2/21 うみあかり（夕朝食付・予約済）</td><td class="right">28,600円＋入湯税</td></tr><tr><td>2/21 公共交通・タクシー</td><td class="right">2,000〜5,000円</td></tr><tr><td>2/22 レンタカー・ガソリン等（2人で按分）</td><td class="right">4,000〜7,000円</td></tr><tr><td>リフト券・板/ブーツ・ウェア</td><td class="right">13,000〜14,000円</td></tr><tr><td>食事・飲み物・その他</td><td class="right">6,000〜8,000円</td></tr><tr><th>合計</th><th class="right">約83,000〜109,000円</th></tr></table><p class="muted">日程・宿泊プラン・新幹線の購入条件・レンタル内容で変動する概算。うみあかりは2/21（日）1泊・2名57,200円で予約済。入湯税は現地払い。</p></section>
+<section class="section"><h2>予約・確認チェックリスト</h2><div class="checklist">
+<label><input type="checkbox">往路：2/20 東京→富山 新幹線</label><label><input type="checkbox">2/20 富山市内ホテル（1泊）</label><label><input type="checkbox">2/21 うみあかり（夕朝食付き・2名／予約済）</label><label><input type="checkbox">うみあかりへ氷見駅の送迎／到着時刻を連絡</label><label><input type="checkbox">2/21 氷見線・市街地周遊バス時刻を再確認</label><label><input type="checkbox">2/22 富山駅前レンタカー（スタッドレス必須）</label><label><input type="checkbox">立山山麓スキー場の営業・積雪・レンタル状況を確認</label><label><input type="checkbox">復路：2/22 富山→東京 新幹線</label></div></section>
+<section class="section"><h2>公式情報・確認先</h2><div class="links"><a href="https://www.umiakari.jp/" target="_blank" rel="noopener">うみあかり公式</a><a href="https://reserve.489ban.net/client/umiakari/0/plan" target="_blank" rel="noopener">うみあかり宿泊プラン</a><a href="https://www.tateyama36.co.jp/" target="_blank" rel="noopener">立山山麓スキー場</a><a href="https://www.kitokitohimi.com/site/stay/454.html" target="_blank" rel="noopener">氷見市街地周遊バス</a><a href="https://www.eki-net.com/" target="_blank" rel="noopener">えきねっと</a></div><p class="muted">このしおりは現時点の計画案です。列車・バス時刻、宿泊料金、ゲレンデ営業、レンタカー在庫は変更されるため、予約・出発前に各公式サイトで再確認してください。</p></section>
+<div class="footer">TOYAMA & HIMI TRIP / 2027.02.20 — 02.22</div>
+</div><!-- /itineraryTab -->
+<section class="section" id="expensesTab" hidden>
+<h2>旅行中の費用入力・精算</h2>
+<div class="expense-intro"><b>使い方：</b>支払いのたびに「誰が・何に・いくら払ったか」を入力してください。データはこのブラウザ内に自動保存されます。旅行後は精算額を確認し、CSVで出力できます。<br><span class="muted">※このページを別の端末・ブラウザで開いた場合、入力内容は自動共有されません。CSVを保存しておくと安心です。</span></div>
+<div class="cols">
+<div class="mini"><h3>旅行メンバー</h3><div class="field"><label for="personA">メンバー1</label><input id="personA" value="自分" maxlength="20"></div><div class="field" style="margin-top:8px"><label for="personB">メンバー2</label><input id="personB" value="同行者" maxlength="20"></div></div>
+<div class="mini"><h3>精算ルール</h3><p class="muted">各支出ごとに負担割合を指定できます。通常は「2人で半分ずつ」を選択。個人の買い物などは全額をどちらかの負担にできます。</p></div>
+</div>
+<h3 style="margin:20px 0 10px">支出を追加</h3>
+<form id="expenseForm">
+<div class="expense-form">
+<div class="field"><label for="expenseDate">日付</label><input type="date" id="expenseDate" required value="2027-02-20"></div>
+<div class="field"><label for="expenseCategory">カテゴリ</label><select id="expenseCategory"><option>交通費</option><option>宿泊費</option><option>食事</option><option>観光・入場料</option><option>レンタカー・ガソリン</option><option>スノーボード</option><option>買い物・お土産</option><option>その他</option></select></div>
+<div class="field full"><label for="expenseMemo">内容（例：富山駅〜東京 新幹線）</label><input id="expenseMemo" maxlength="100" placeholder="支払った内容を入力" required></div>
+<div class="field"><label for="expenseAmount">金額（円）</label><input type="number" id="expenseAmount" min="1" step="1" placeholder="例：12800" required></div>
+<div class="field"><label for="expensePayer">支払った人</label><select id="expensePayer"><option value="A">自分</option><option value="B">同行者</option></select></div>
+<div class="field full"><label for="expenseShare">費用を負担する人</label><select id="expenseShare"><option value="both">2人で半分ずつ</option><option value="A">メンバー1が全額負担</option><option value="B">メンバー2が全額負担</option></select></div>
+</div>
+<div class="actionrow"><button class="action" type="submit">＋ 支出を追加</button><button class="action secondary" type="reset">入力をクリア</button></div>
+</form>
+<h3 style="margin:24px 0 8px">費用サマリー</h3>
+<div class="summary-grid"><div class="summary-card"><small>旅行全体の支出</small><strong id="totalExpense">¥0</strong></div><div class="summary-card"><small id="paidALabel">自分が支払った額</small><strong id="paidA">¥0</strong></div><div class="summary-card"><small id="paidBLabel">同行者が支払った額</small><strong id="paidB">¥0</strong></div></div>
+<div class="mini"><h3>最終精算額</h3><p id="settlementText" class="muted">支出を登録すると、精算額がここに表示されます。</p><div class="settlement" id="settlementBox" hidden></div></div>
+<h3 style="margin:24px 0 8px">支出履歴</h3>
+<div id="expenseList" class="empty">まだ支出が登録されていません。</div>
+<div class="actionrow"><button class="action" id="exportCsv" type="button">CSVで出力</button><button class="action secondary" id="exportBackup" type="button">バックアップJSON</button><button class="action danger" id="clearExpenses" type="button">全データを削除</button></div>
+<p class="muted" style="margin-top:10px">精算の考え方：各人の「実際に支払った額」と「本来負担する額」の差額を計算し、差額が大きい側へもう一方が支払う金額を表示します。</p>
+</section>
+</main>
+<script>
+(()=>{
+const KEY='toyama_himi_trip_expenses_2027_v1';
+const $=id=>document.getElementById(id);
+let expenses=[];
+try{expenses=JSON.parse(localStorage.getItem(KEY)||'[]');if(!Array.isArray(expenses))expenses=[];}catch(e){expenses=[];}
+const save=()=>localStorage.setItem(KEY,JSON.stringify(expenses));
+const yen=n=>'¥'+Math.round(n).toLocaleString('ja-JP');
+const names=()=>({A:$('personA').value.trim()||'メンバー1',B:$('personB').value.trim()||'メンバー2'});
+function switchTab(which){const itinerary=which==='itinerary';$('itineraryTab').hidden=!itinerary;$('expensesTab').hidden=itinerary;$('showItinerary').classList.toggle('active',itinerary);$('showExpenses').classList.toggle('active',!itinerary);$('showItinerary').setAttribute('aria-selected',String(itinerary));$('showExpenses').setAttribute('aria-selected',String(!itinerary));window.scrollTo({top:0,behavior:'smooth'});}
+$('showItinerary').addEventListener('click',()=>switchTab('itinerary'));$('showExpenses').addEventListener('click',()=>switchTab('expenses'));
+function render(){const n=names();$('expensePayer').options[0].text=n.A;$('expensePayer').options[1].text=n.B;$('expenseShare').options[1].text=n.A+'が全額負担';$('expenseShare').options[2].text=n.B+'が全額負担';
+let paid={A:0,B:0},burden={A:0,B:0},total=0;
+expenses.forEach(x=>{total+=x.amount;paid[x.payer]+=x.amount;if(x.share==='both'){burden.A+=x.amount/2;burden.B+=x.amount/2;}else burden[x.share]+=x.amount;});
+$('totalExpense').textContent=yen(total);$('paidA').textContent=yen(paid.A);$('paidB').textContent=yen(paid.B);$('paidALabel').textContent=n.A+'が支払った額';$('paidBLabel').textContent=n.B+'が支払った額';
+const netA=paid.A-burden.A, netB=paid.B-burden.B;
+if(Math.abs(netA)<0.5){$('settlementText').textContent='精算は不要です。2人の支払額と負担額が一致しています。';$('settlementBox').hidden=true;}
+else{const from=netA>0?n.B:n.A,to=netA>0?n.A:n.B,amount=Math.abs(netA);$('settlementText').textContent='';$('settlementBox').hidden=false;$('settlementBox').innerHTML='<b>'+from+' → '+to+' に '+yen(amount)+' を支払う</b><br><span class="muted">'+n.A+'の負担額 '+yen(burden.A)+' ／ '+n.B+'の負担額 '+yen(burden.B)+'</span>';}
+if(!expenses.length){$('expenseList').className='empty';$('expenseList').textContent='まだ支出が登録されていません。';return;}
+$('expenseList').className='table-wrap';const rows=[...expenses].sort((a,b)=>a.date.localeCompare(b.date));
+$('expenseList').innerHTML='<table class="expense-table"><thead><tr><th>日付</th><th>カテゴリ</th><th>内容</th><th class="right">金額</th><th>支払者</th><th>負担</th><th></th></tr></thead><tbody>'+rows.map(x=>'<tr><td>'+x.date+'</td><td>'+esc(x.category)+'</td><td>'+esc(x.memo)+'</td><td class="right">'+yen(x.amount)+'</td><td>'+esc(n[x.payer])+'</td><td>'+esc(x.share==='both'?'半分ずつ':n[x.share]+'全額')+'</td><td><button class="delete-btn" data-del="'+x.id+'" type="button">削除</button></td></tr>').join('')+'</tbody></table>';
+}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+$('expenseForm').addEventListener('submit',e=>{e.preventDefault();const amount=Number($('expenseAmount').value);if(!Number.isFinite(amount)||amount<=0)return;expenses.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,7),date:$('expenseDate').value,category:$('expenseCategory').value,memo:$('expenseMemo').value.trim(),amount,payer:$('expensePayer').value,share:$('expenseShare').value});save();$('expenseMemo').value='';$('expenseAmount').value='';render();});
+$('expenseList').addEventListener('click',e=>{const id=e.target.dataset.del;if(!id)return;expenses=expenses.filter(x=>x.id!==id);save();render();});
+$('personA').addEventListener('input',render);$('personB').addEventListener('input',render);
+$('exportCsv').addEventListener('click',()=>{if(!expenses.length){alert('出力する支出がありません。');return;}const n=names(),header=['日付','カテゴリ','内容','金額','支払者','負担ルール'];const rows=expenses.map(x=>[x.date,x.category,x.memo,x.amount,n[x.payer],x.share==='both'?'半分ずつ':n[x.share]+'全額']);const csv='\ufeff'+[header,...rows].map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\r\n');download(csv,'toyama_himi_expenses.csv','text/csv;charset=utf-8');});
+$('exportBackup').addEventListener('click',()=>download(JSON.stringify({members:names(),expenses},null,2),'toyama_himi_expenses_backup.json','application/json'));
+function download(content,name,type){const blob=new Blob([content],{type}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;a.click();URL.revokeObjectURL(url);}
+$('clearExpenses').addEventListener('click',()=>{if(confirm('登録した支出データをすべて削除します。この操作は取り消せません。CSVまたはJSONでバックアップ済みですか？')){expenses=[];save();render();}});
+render();
+})();
+</script>
+</body></html>
